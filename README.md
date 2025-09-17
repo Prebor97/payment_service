@@ -1,4 +1,4 @@
-# Event Management System
+# Payment Service
 
 ## Overview
 This project is a microservices-based event management system comprising five independent services: User Service, Events/Ticket Service, Recon/Schedule Service, Payment Service, and Notification Service. Each service communicates asynchronously via Apache Kafka. The system supports user authentication, event management, payment processing, payment reconciliation, and user notifications.
